@@ -3,43 +3,285 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A hands-on learning lab for HTML, CSS, JavaScript, and program development.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123047'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='36' font-weight='700' fill='white'%3EW%3C/text%3E%3C/svg%3E">
   <title>WebDev Learning Lab</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header"><nav class="navbar container" aria-label="Main navigation"><a class="brand" href="#top">WebDev <span>Learning Lab</span></a><button class="nav-toggle" type="button" aria-expanded="false">☰</button><div class="nav-links"><a href="#development">Development</a><a href="#ipo">IPO</a><a href="#editor">Editor</a><a href="#fundamentals">Fundamentals</a><a href="#exercises">Exercises</a><a href="#quiz">Quiz</a><a href="#chatbot">Chatbot</a></div></nav></header>
-  <div id="welcome" class="welcome">Welcome! Start learning web development today.</div>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#top">WebDev <span>Learning Lab</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links" aria-label="Open navigation">Menu</button>
+      <div id="primary-links" class="nav-links">
+        <a href="#development">Development</a><a href="#ipo">IPO</a><a href="#editor">Editor</a>
+        <a href="#fundamentals">Fundamentals</a><a href="#exercises">Exercises</a>
+        <a href="#videos">Videos</a><a href="#quiz">Quiz</a><a href="#chatbot">Chatbot</a>
+      </div>
+    </nav>
+  </header>
+  <div id="welcome" class="welcome" role="status" aria-live="polite">Welcome! Start learning web development today.</div>
+
   <main id="top">
-    <section class="hero container"><div><p class="eyebrow">Learn • Build • Experiment</p><h1>Build your web development skills.</h1><p>Explore HTML, CSS, JavaScript, program development, and interactive problem solving.</p><a class="button" href="#development">Start Learning</a></div><div class="hero-card"><span id="date-time"></span><small>Current date &amp; time</small></div></section>
+    <section class="hero container">
+      <div>
+        <p class="eyebrow">Learn · Build · Experiment</p>
+        <h1>Build your web development skills.</h1>
+        <p>Explore how the web works, practice real code, and build confidence one small project at a time.</p>
+        <a class="button" href="#development">Start learning</a>
+      </div>
+      <div class="hero-card"><span id="date-time"></span><small>Current date &amp; time</small></div>
+    </section>
 
-    <section id="development" class="section container"><div class="section-heading"><p class="eyebrow">Component 1</p><h2>Introduction to Program Development</h2></div><div class="two-column"><article class="card"><h3>Core concepts</h3><dl><dt>Program development</dt><dd>Creating software through an organized process.</dd><dt>Computer program</dt><dd>Instructions that a computer follows.</dd><dt>Programming language</dt><dd>A language for writing instructions, such as JavaScript.</dd><dt>Web development</dt><dd>Creating and maintaining websites and applications.</dd><dt>HTML, CSS, JavaScript</dt><dd>Structure, presentation, and behavior.</dd><dt>Front end vs. back end</dt><dd>What users see versus server logic and data.</dd><dt>Why it matters</dt><dd>Web development supports education, communication, and commerce.</dd></dl></article><article class="card"><h3>Program Development Life Cycle</h3><div class="lifecycle"><div><b>1</b><span>Problem identification</span></div><div>↓</div><div><b>2</b><span>Problem analysis</span></div><div>↓</div><div><b>3</b><span>Algorithm design</span></div><div>↓</div><div><b>4</b><span>Flowchart development</span></div><div>↓</div><div><b>5</b><span>Coding &amp; implementation</span></div><div>↓</div><div><b>6</b><span>Testing &amp; debugging</span></div><div>↓</div><div><b>7</b><span>Documentation &amp; maintenance</span></div></div></article></div></section>
+    <section id="development" class="section container">
+      <div class="section-heading"><p class="eyebrow">Component 1</p><h2>Introduction to Program Development</h2></div>
+      <div class="two-column">
+        <article class="card">
+          <h3>Core concepts</h3>
+          <dl>
+            <dt>Program development</dt><dd>A planned process for understanding a problem, creating software, checking it, and improving it.</dd>
+            <dt>Computer program</dt><dd>A set of precise instructions a computer can execute to perform a task.</dd>
+            <dt>Programming language</dt><dd>A formal way to express instructions, data, and logic; JavaScript is used in browsers and servers.</dd>
+            <dt>Web development</dt><dd>Building and maintaining websites and web applications.</dd>
+            <dt>HTML, CSS, and JavaScript</dt><dd>HTML structures content, CSS styles it, and JavaScript adds behavior.</dd>
+            <dt>Front end and back end</dt><dd>The front end runs in the browser and presents the interface. The back end runs on a server and commonly handles data, accounts, and application rules.</dd>
+            <dt>Why web development matters</dt><dd>Websites make information and services accessible across devices, supporting learning, communication, and business.</dd>
+          </dl>
+        </article>
+        <article class="card">
+          <h3>Program Development Life Cycle</h3>
+          <p>Each stage builds on the previous work; testing and maintenance can send a project back for improvement.</p>
+          <ol class="lifecycle">
+            <li><b>1</b><span><strong>Problem identification</strong> — define the need and who it affects.</span></li>
+            <li><b>2</b><span><strong>Problem analysis</strong> — gather requirements, inputs, outputs, and constraints.</span></li>
+            <li><b>3</b><span><strong>Algorithm design</strong> — write ordered steps to solve the problem.</span></li>
+            <li><b>4</b><span><strong>Flowchart development</strong> — map steps and decisions visually.</span></li>
+            <li><b>5</b><span><strong>Coding and implementation</strong> — turn the design into a program.</span></li>
+            <li><b>6</b><span><strong>Testing and debugging</strong> — check expected cases and fix defects.</span></li>
+            <li><b>7</b><span><strong>Documentation and maintenance</strong> — explain, update, and support the program.</span></li>
+          </ol>
+        </article>
+      </div>
+    </section>
 
-    <section id="ipo" class="section tinted"><div class="container"><div class="section-heading"><p class="eyebrow">Component 2</p><h2>Input, Process, and Output</h2></div><div class="ipo-diagram"><div><span>01</span><h3>Input</h3><p>User-entered name</p></div><b>→</b><div><span>02</span><h3>Process</h3><p>Combine name and greeting</p></div><b>→</b><div><span>03</span><h3>Output</h3><p>Display greeting</p></div></div><div class="two-column"><article class="card"><h3>Primary example</h3><pre><code>let name = prompt("Enter your name:");
-alert("Hello, " + name);</code></pre><label for="ipo-name">Enter a name</label><div class="inline-form"><input id="ipo-name" placeholder="Your name"><button id="ipo-run" class="button">Run</button></div><div id="ipo-output" class="output"></div></article><article class="card"><h3>Real-world IPO examples</h3><p><b>Calculator:</b> numbers → operations → result.</p><p><b>Student grade:</b> score → compare ranges → letter grade.</p><p><b>Shopping total:</b> prices and tax → calculate → final total.</p><div class="inline-form"><input id="shop-price" type="number" value="25"><input id="shop-tax" type="number" value="8"><button id="shop-run" class="button secondary">Calculate</button></div><div id="shop-output" class="output"></div></article></div></div></section>
+    <section id="ipo" class="section tinted">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">Component 2</p><h2>Input, Process, and Output</h2><p>Programs take in information, work with it, and provide a result.</p></div>
+        <div class="ipo-diagram" aria-label="Input leads to process, which leads to output">
+          <div><span>01</span><h3>Input</h3><p>Information entered or received</p></div><b aria-hidden="true">→</b>
+          <div><span>02</span><h3>Process</h3><p>Operations performed on the data</p></div><b aria-hidden="true">→</b>
+          <div><span>03</span><h3>Output</h3><p>Information displayed or returned</p></div>
+        </div>
+        <article class="card ipo-primary">
+          <h3>Primary example: a personalized greeting</h3>
+          <pre><code>let name = prompt("Enter your name:");
+alert("Hello, " + name);</code></pre>
+          <div class="ipo-explanation">
+            <p><b>Input:</b> <code>prompt()</code> asks for a name and stores it in <code>name</code>.</p>
+            <p><b>Process:</b> JavaScript joins the text <code>"Hello, "</code> with the entered name.</p>
+            <p><b>Output:</b> <code>alert()</code> displays the personalized greeting.</p>
+          </div>
+          <label for="ipo-name">Try it: enter a name</label>
+          <div class="inline-form"><input id="ipo-name" placeholder="Your name"><button id="ipo-run" class="button" type="button">Run greeting</button></div>
+          <div id="ipo-output" class="output" role="status" aria-live="polite"></div>
+        </article>
+        <div class="ipo-examples">
+          <article class="card">
+            <h3>Calculator</h3><p><b>Input</b> two numbers · <b>Process</b> add them · <b>Output</b> the sum.</p>
+            <div class="inline-form"><label class="sr-only" for="ipo-calc-a">First number</label><input id="ipo-calc-a" type="number" value="8"><label class="sr-only" for="ipo-calc-b">Second number</label><input id="ipo-calc-b" type="number" value="2"><button id="ipo-calc-run" class="button secondary" type="button">Add numbers</button></div>
+            <div id="ipo-calc-output" class="output" role="status"></div>
+          </article>
+          <article class="card">
+            <h3>Student grade calculator</h3><p><b>Input</b> a score · <b>Process</b> compare grade boundaries · <b>Output</b> a letter grade.</p>
+            <label for="ipo-score">Score from 0 to 100</label>
+            <div class="inline-form"><input id="ipo-score" type="number" min="0" max="100" value="82"><button id="ipo-grade-run" class="button secondary" type="button">Check grade</button></div>
+            <div id="ipo-grade-output" class="output" role="status"></div>
+            <small>Criteria: A 90–100, B 80–89, C 70–79, D 60–69, F below 60.</small>
+          </article>
+          <article class="card">
+            <h3>Shopping total</h3><p><b>Input</b> price and tax rate · <b>Process</b> add calculated tax · <b>Output</b> the total.</p>
+            <div class="inline-form"><label class="sr-only" for="shop-price">Price in dollars</label><input id="shop-price" type="number" min="0" step="0.01" value="25"><label class="sr-only" for="shop-tax">Tax percent</label><input id="shop-tax" type="number" min="0" step="0.01" value="8"><button id="shop-run" class="button secondary" type="button">Calculate total</button></div>
+            <div id="shop-output" class="output" role="status"></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <section id="editor" class="section container"><div class="section-heading"><p class="eyebrow">Component 3</p><h2>Interactive Code Editor</h2><p>Edit HTML, CSS, and JavaScript, then run the code in the live preview.</p></div><div class="editor-toolbar"><label for="editor-example">Example:</label><select id="editor-example"><option value="intro">Personal introduction</option><option value="responsive">Responsive card</option><option value="calculator">Interactive calculator</option></select><button id="run-code" class="button">Run</button><button id="reset-code" class="button secondary">Reset</button></div><div class="code-editor"><div><label for="html-code">HTML</label><textarea id="html-code"></textarea></div><div><label for="css-code">CSS</label><textarea id="css-code"></textarea></div><div><label for="js-code">JavaScript</label><textarea id="js-code"></textarea></div></div><iframe id="preview" title="Live code preview" sandbox="allow-scripts allow-modals"></iframe></section>
+    <section id="editor" class="section container">
+      <div class="section-heading"><p class="eyebrow">Component 3</p><h2>Interactive Code Editor</h2><p>Choose an example, edit the HTML, CSS, or JavaScript, and run it to update the preview. The preview is isolated from this page.</p></div>
+      <div class="editor-toolbar">
+        <label for="editor-example">Example:</label>
+        <select id="editor-example"><option value="intro">Personal introduction</option><option value="responsive">Responsive card</option><option value="calculator">Interactive calculator</option></select>
+        <button id="run-code" class="button" type="button">Run code</button><button id="reset-code" class="button secondary" type="button">Reset example</button>
+      </div>
+      <div class="code-editor">
+        <div><label for="html-code">HTML</label><textarea id="html-code" spellcheck="false" aria-label="Editable HTML source"></textarea></div>
+        <div><label for="css-code">CSS</label><textarea id="css-code" spellcheck="false" aria-label="Editable CSS source"></textarea></div>
+        <div><label for="js-code">JavaScript</label><textarea id="js-code" spellcheck="false" aria-label="Editable JavaScript source"></textarea></div>
+      </div>
+      <iframe id="preview" title="Live code preview" sandbox="allow-scripts allow-modals"></iframe>
+    </section>
 
-    <section id="fundamentals" class="section tinted"><div class="container"><div class="section-heading"><p class="eyebrow">Component 4</p><h2>HTML, CSS &amp; JavaScript Fundamentals</h2></div><div class="accordion-grid"><article class="card"><h3>HTML</h3><p>Document structure, headings, links, images, lists, tables, forms, buttons, multimedia, semantic elements, and containers.</p><pre><code>&lt;h1&gt;Hello&lt;/h1&gt;
-&lt;a href="https://example.com"&gt;Visit&lt;/a&gt;</code></pre></article><article class="card"><h3>CSS</h3><p>Inline, internal, and external CSS; selectors, colors, typography, spacing, box model, Flexbox, Grid, responsive design, and media queries.</p><pre><code>.card { display:flex; padding:1rem; }
-@media (max-width:600px) { .card { display:block; } }</code></pre></article><article class="card"><h3>JavaScript</h3><p>Variables, data types, operators, conditions, loops, functions, arrays, objects, DOM manipulation, events, input, and output.</p><pre><code>let score = 85;
-const passed = score &gt;= 60;
-for (let i=1;i&lt;=3;i++) console.log(i);</code></pre></article><article class="card"><h3>DOM &amp; events</h3><pre><code>const button=document.querySelector("button");
+    <section id="fundamentals" class="section tinted">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">Component 4</p><h2>HTML, CSS, and JavaScript Fundamentals</h2><p>Open each topic for a short explanation and a code example. Copy a snippet into the editor above to experiment.</p></div>
+        <div class="fundamentals-grid">
+          <article class="card topic-card">
+            <h3>HTML fundamentals</h3>
+            <details><summary>Document structure</summary><p>A document declares its type, language, metadata, and visible page content.</p><pre><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;title&gt;Page&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;&lt;main&gt;Page content&lt;/main&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre></details>
+            <details><summary>Headings and paragraphs</summary><p>Headings describe the outline; paragraphs contain related prose.</p><pre><code>&lt;h1&gt;A clear page title&lt;/h1&gt;
+&lt;h2&gt;A section&lt;/h2&gt;
+&lt;p&gt;A short explanatory paragraph.&lt;/p&gt;</code></pre></details>
+            <details><summary>Links and images</summary><p>Links use <code>href</code>; images use <code>src</code> and meaningful alternative text.</p><pre><code>&lt;a href="https://developer.mozilla.org/"&gt;Read MDN&lt;/a&gt;
+&lt;img src="photo.jpg" alt="A mountain at sunrise"&gt;</code></pre></details>
+            <details><summary>Lists and tables</summary><p>Use lists for grouped items and tables for data with row and column relationships.</p><pre><code>&lt;ul&gt;&lt;li&gt;HTML&lt;/li&gt;&lt;li&gt;CSS&lt;/li&gt;&lt;/ul&gt;
+&lt;table&gt;&lt;tr&gt;&lt;th&gt;Topic&lt;/th&gt;&lt;th&gt;Hours&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></details>
+            <details><summary>Forms and input fields</summary><p>Labels make form controls understandable and accessible.</p><pre><code>&lt;label for="email"&gt;Email&lt;/label&gt;
+&lt;input id="email" type="email" required&gt;
+&lt;button type="submit"&gt;Subscribe&lt;/button&gt;</code></pre></details>
+            <details><summary>Buttons and multimedia</summary><p>Buttons trigger actions; native audio and video elements can play media.</p><pre><code>&lt;button type="button"&gt;Show details&lt;/button&gt;
+&lt;video controls width="320" src="lesson.mp4"&gt;
+  Your browser does not support video.
+&lt;/video&gt;</code></pre></details>
+            <details><summary>Semantic elements and containers</summary><p>Semantic regions such as <code>header</code>, <code>nav</code>, <code>main</code>, and <code>footer</code> communicate purpose. Use <code>div</code> as a generic container when no semantic element fits.</p><pre><code>&lt;main&gt;&lt;section aria-labelledby="news"&gt;
+  &lt;h2 id="news"&gt;News&lt;/h2&gt;
+  &lt;div class="card"&gt;A generic styled container&lt;/div&gt;
+&lt;/section&gt;&lt;/main&gt;</code></pre></details>
+          </article>
+          <article class="card topic-card">
+            <h3>CSS fundamentals</h3>
+            <details><summary>Inline, internal, and external CSS</summary><p>Styles can be on an element, in a page's <code>style</code> element, or in a linked stylesheet.</p><pre><code>&lt;p style="color: navy"&gt;Inline style&lt;/p&gt;
+&lt;style&gt;.note { color: teal; }&lt;/style&gt;
+&lt;link rel="stylesheet" href="styles.css"&gt;</code></pre></details>
+            <details><summary>Selectors and properties</summary><p>Selectors target elements; declarations set property values.</p><pre><code>.notice { color: #155e75; padding: 1rem; }
+#main-title { font-size: 2rem; }</code></pre></details>
+            <details><summary>Colors, backgrounds, fonts, and text</summary><p>Use color and typography rules to establish readable visual hierarchy.</p><pre><code>body { color: #172b4d; background: #f5f8fc; }
+h1 { font: 700 2rem/1.2 system-ui, sans-serif; }</code></pre></details>
+            <details><summary>Margins, padding, borders, and shadows</summary><p>Margin creates outside space; padding creates space inside the border.</p><pre><code>.card {
+  margin: 1rem; padding: 1.5rem;
+  border: 1px solid #d5deeb; border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(23 43 77 / 10%);
+}</code></pre></details>
+            <details><summary>CSS Box Model</summary><p>Every box is content surrounded by padding, border, and margin. <code>border-box</code> includes padding and border in the set width.</p><pre><code>* { box-sizing: border-box; }
+.box { width: 240px; padding: 16px; border: 2px solid; }</code></pre></details>
+            <details><summary>Flexbox and Grid</summary><p>Flexbox lays items along one axis; Grid lays items across rows and columns.</p><pre><code>.row { display: flex; gap: 1rem; align-items: center; }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }</code></pre></details>
+            <details><summary>Responsive design and media queries</summary><p>Flexible widths and breakpoints help layouts adapt to smaller viewports.</p><pre><code>.cards { display: grid; grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 640px) {
+  .cards { grid-template-columns: 1fr; }
+}</code></pre></details>
+          </article>
+          <article class="card topic-card">
+            <h3>JavaScript fundamentals</h3>
+            <details><summary>Variables and data types</summary><p><code>const</code> is the default binding, <code>let</code> can be reassigned, and <code>var</code> is legacy function-scoped syntax. Values include strings, numbers, booleans, arrays, objects, and <code>null</code>.</p><pre><code>const learner = "Sam";
+let lessons = 3;
+var isEnrolled = true;</code></pre></details>
+            <details><summary>Arithmetic and comparison operators</summary><p>Arithmetic calculates values; comparison operators produce true or false.</p><pre><code>const total = 12 + 8;
+const isPassing = total >= 60;
+const isExact = total === 20;</code></pre></details>
+            <details><summary>Logical operators</summary><p><code>&amp;&amp;</code> means both conditions, <code>||</code> means either, and <code>!</code> reverses a boolean.</p><pre><code>const canSubmit = name !== "" &amp;&amp; email.includes("@");
+const needsHelp = score &lt; 60 || absent;
+const isClosed = !isOpen;</code></pre></details>
+            <details><summary>Conditional statements</summary><p>Use <code>if</code>, <code>else if</code>, and <code>else</code> to choose a path.</p><pre><code>if (score >= 90) grade = "A";
+else if (score >= 80) grade = "B";
+else grade = "Keep practicing";</code></pre></details>
+            <details><summary>For and while loops</summary><p>A <code>for</code> loop is useful when counting; a <code>while</code> loop continues while its condition is true.</p><pre><code>for (let i = 1; i &lt;= 3; i++) console.log(i);
+let count = 0;
+while (count &lt; 2) { count++; }</code></pre></details>
+            <details><summary>Functions</summary><p>Functions package reusable steps and can return a result.</p><pre><code>function greet(name) {
+  return `Hello, ${name}!`;
+}
+console.log(greet("Sam"));</code></pre></details>
+            <details><summary>Arrays and objects</summary><p>Arrays hold ordered values; objects group values under named properties.</p><pre><code>const topics = ["HTML", "CSS"];
+const course = { title: "Web basics", weeks: 4 };
+console.log(topics[0], course.title);</code></pre></details>
+            <details><summary>DOM manipulation and events</summary><p>Select elements from the page, update their content, and listen for user actions.</p><pre><code>const button = document.querySelector("button");
 button.addEventListener("click", () =&gt; {
-  document.querySelector("h1").textContent="Changed!";
-});</code></pre></article></div></div></section>
+  document.querySelector("h1").textContent = "Updated!";
+});</code></pre></details>
+            <details><summary>User input and output</summary><p>Read form values and show results in the page; validate user data before using it.</p><pre><code>const name = document.querySelector("#name").value.trim();
+document.querySelector("#result").textContent =
+  name ? `Hello, ${name}!` : "Enter your name.";</code></pre></details>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <section id="exercises" class="section container"><div class="section-heading"><p class="eyebrow">Component 5</p><h2>Interactive Programming Exercises</h2></div><div class="exercise-layout"><aside id="exercise-list" class="exercise-list"></aside><article class="exercise-workspace"><h3 id="exercise-title"></h3><p id="exercise-problem"></p><div class="exercise-meta"><p><b>Sample input:</b> <span id="exercise-input"></span></p><p><b>Expected output:</b> <span id="exercise-output"></span></p></div><label for="exercise-code">Editable solution</label><textarea id="exercise-code"></textarea><div class="editor-toolbar"><button id="exercise-run" class="button">Run solution</button><button id="exercise-reset" class="button secondary">Reset</button></div><iframe id="exercise-preview" title="Exercise preview" sandbox="allow-scripts allow-modals"></iframe></article></div></section>
+    <section id="exercises" class="section container">
+      <div class="section-heading"><p class="eyebrow">Component 5</p><h2>Interactive Programming Exercises</h2><p>Read the problem and sample result, edit the solution, and run it in the isolated preview. Reset restores the starter code.</p></div>
+      <div class="exercise-layout">
+        <aside id="exercise-list" class="exercise-list" aria-label="Choose an exercise"></aside>
+        <article class="exercise-workspace card">
+          <h3 id="exercise-title"></h3><p id="exercise-problem"></p>
+          <div class="exercise-meta"><p><b>Sample input:</b> <span id="exercise-input"></span></p><p><b>Expected output:</b> <span id="exercise-output"></span></p></div>
+          <label for="exercise-code">Editable HTML, CSS, and JavaScript</label><textarea id="exercise-code" spellcheck="false"></textarea>
+          <div class="editor-toolbar"><button id="exercise-run" class="button" type="button">Run solution</button><button id="exercise-reset" class="button secondary" type="button">Reset exercise</button></div>
+          <iframe id="exercise-preview" title="Exercise output preview" sandbox="allow-scripts allow-modals"></iframe>
+        </article>
+      </div>
+    </section>
 
-    <section id="flowchart" class="section tinted"><div class="container"><div class="section-heading"><p class="eyebrow">Component 6</p><h2>Even or Odd Flowchart</h2></div><div class="two-column"><article class="card flowchart"><div class="flow oval">Start</div><div>↓</div><div class="flow parallelogram">Input a number</div><div>↓</div><div class="flow diamond">Divisible by 2?</div><div class="branches"><span>Yes → Even</span><span>No → Odd</span></div><div>↓</div><div class="flow oval">End</div></article><article class="card"><h3>Symbols and JavaScript</h3><p><b>Oval:</b> start/end. <b>Parallelogram:</b> input/output. <b>Diamond:</b> decision. <b>Arrow:</b> direction.</p><pre><code>let number = Number(prompt("Enter a number:"));
-alert(number % 2 === 0 ? "Even" : "Odd");</code></pre><div class="inline-form"><input id="even-number" type="number" value="8"><button id="even-run" class="button">Follow steps</button></div><div id="even-output" class="output"></div></article></div></div></section>
+    <section id="flowchart" class="section tinted">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">Component 6</p><h2>Even or Odd: Flowchart and Algorithm</h2></div>
+        <div class="two-column">
+          <article class="card flowchart" aria-label="Flowchart: start, input a number, decide if divisible by two, display even or odd, end">
+            <div class="flow oval">Start</div><div class="flow-arrow" aria-hidden="true">↓</div>
+            <div class="flow parallelogram">Input a number</div><div class="flow-arrow" aria-hidden="true">↓</div>
+            <div class="decision-wrap"><div class="flow diamond"><span>Divisible by 2?</span></div></div>
+            <div class="branches"><span>Yes → Display “Even”</span><span>No → Display “Odd”</span></div>
+            <div class="flow-arrow" aria-hidden="true">↓</div><div class="flow oval">End</div>
+          </article>
+          <article class="card">
+            <h3>Symbols and JavaScript</h3><p><b>Oval:</b> start/end. <b>Parallelogram:</b> input or output. <b>Diamond:</b> decision. <b>Arrows:</b> execution direction.</p>
+            <pre><code>const number = Number(input);
+if (number % 2 === 0) {
+  output = "Even";
+} else {
+  output = "Odd";
+}</code></pre>
+            <label for="even-number">Enter a number</label>
+            <div class="inline-form"><input id="even-number" type="number" value="8"><button id="even-run" class="button" type="button">Follow the steps</button></div>
+            <div id="even-output" class="output" role="status" aria-live="polite"></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <section id="videos" class="section container"><div class="section-heading"><p class="eyebrow">Component 7</p><h2>Web Development Video Center</h2></div><div class="video-grid"><article class="card video-card"><h3>HTML &amp; Web Development</h3><p>Learn HTML structure and markup.</p><div class="video-wrap"><iframe src="https://www.youtube.com/embed/UB1O30fR-EE" title="HTML Crash Course" allowfullscreen loading="lazy"></iframe></div><p class="source">Source: Traversy Media</p><h4>What I Learned</h4><ul><li>HTML tags structure content.</li><li>Semantic elements communicate meaning.</li><li>Links, images, and forms extend pages.</li></ul></article><article class="card video-card"><h3>CSS &amp; Responsive Design</h3><p>Explore layout and responsive styling.</p><div class="video-wrap"><iframe src="https://www.youtube.com/embed/yfoY53QXEnI" title="CSS Crash Course" allowfullscreen loading="lazy"></iframe></div><p class="source">Source: Traversy Media</p><h4>What I Learned</h4><ul><li>Selectors connect CSS rules to elements.</li><li>Flexbox and Grid organize layouts.</li><li>Media queries adapt screen sizes.</li></ul></article><article class="card video-card"><h3>JavaScript for Beginners</h3><p>Learn variables, functions, events, and DOM interaction.</p><div class="video-wrap"><iframe src="https://www.youtube.com/embed/W6NZfCO5SIk" title="JavaScript Tutorial" allowfullscreen loading="lazy"></iframe></div><p class="source">Source: Programming with Mosh</p><h4>What I Learned</h4><ul><li>Variables store values.</li><li>Functions organize behavior.</li><li>Events let JavaScript respond to users.</li></ul></article></div></section>
+    <section id="videos" class="section container">
+      <div class="section-heading"><p class="eyebrow">Component 7</p><h2>Web Development Video Center</h2><p>Watch a lesson, then use the learning points to guide your practice.</p></div>
+      <div class="video-grid">
+        <article class="card video-card"><h3>HTML and Web Development</h3><p>Learn document structure, elements, and useful markup patterns.</p><div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/UB1O30fR-EE" title="HTML Crash Course for Absolute Beginners by Traversy Media" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p class="source">Source: Traversy Media · YouTube</p><h4>What I Learned</h4><ul><li>HTML elements give a page its content structure.</li><li>Semantic elements help describe the role of page regions.</li><li>Links, images, and forms connect content and user actions.</li></ul></article>
+        <article class="card video-card"><h3>CSS Fundamentals and Responsive Design</h3><p>Explore selectors, the box model, and styling a page for different screens.</p><div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/yfoY53QXEnI" title="CSS Crash Course for Absolute Beginners by Traversy Media" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p class="source">Source: Traversy Media · YouTube</p><h4>What I Learned</h4><ul><li>Selectors match CSS rules to page elements.</li><li>Spacing, borders, and sizing are explained by the box model.</li><li>Flexible layouts and media queries support responsive design.</li></ul></article>
+        <article class="card video-card"><h3>JavaScript for Beginners</h3><p>Practice variables, functions, events, and browser behavior.</p><div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/W6NZfCO5SIk" title="JavaScript Tutorial for Beginners by Programming with Mosh" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p class="source">Source: Programming with Mosh · YouTube</p><h4>What I Learned</h4><ul><li>Variables store values that a program can use.</li><li>Functions group reusable logic and can return values.</li><li>Events let JavaScript respond to actions such as clicks.</li></ul></article>
+      </div>
+    </section>
 
-    <section id="quiz" class="section tinted"><div class="container"><div class="section-heading"><p class="eyebrow">Component 8</p><h2>Web Development Quiz</h2></div><div id="quiz-app" class="card quiz-app"></div></div></section>
+    <section id="quiz" class="section tinted">
+      <div class="container"><div class="section-heading"><p class="eyebrow">Component 8</p><h2>Web Development Quiz</h2><p>Choose an answer for instant feedback and an explanation. Your score is shown when you finish.</p></div><div id="quiz-app" class="card quiz-app" aria-live="polite"></div></div>
+    </section>
 
-    <section id="chatbot" class="section container"><div class="section-heading"><p class="eyebrow">Component 9</p><h2>Web Development Chatbot</h2><p>A local educational assistant requiring no API keys.</p></div><div class="chatbot card"><div id="chat-messages" class="chat-messages"><div class="chat bot"><b>Learning assistant:</b> Ask me about HTML, CSS, JavaScript, responsiveness, loops, functions, or debugging.</div></div><form id="chat-form" class="chat-form"><input id="chat-input" placeholder="Ask a web development question..." autocomplete="off"><button class="button" type="submit">Send</button></form></div></section>
+    <section id="chatbot" class="section container">
+      <div class="section-heading"><p class="eyebrow">Component 9</p><h2>Web Development Learning Assistant</h2><p>This private, browser-based assistant needs no API key. It uses topic-aware guidance and examples; it does not send your questions to a service.</p></div>
+      <div class="chatbot card">
+        <div id="chat-messages" class="chat-messages" aria-live="polite"><div class="chat bot"><b>Learning assistant:</b> Ask a question or choose a starter prompt. I can explain a concept, help debug a common issue, or outline project steps.</div></div>
+        <div class="chat-prompts" aria-label="Example questions">
+          <button type="button" class="prompt-button">How do HTML elements and attributes work?</button>
+          <button type="button" class="prompt-button">How can I make a layout responsive?</button>
+          <button type="button" class="prompt-button">When should I use let or const?</button>
+          <button type="button" class="prompt-button">How do I debug a button that does nothing?</button>
+          <button type="button" class="prompt-button">What are the steps to build a to-do list?</button>
+        </div>
+        <form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input">Ask a web development question</label><input id="chat-input" placeholder="Ask a web development question..." autocomplete="off"><button class="button" type="submit">Send</button></form>
+      </div>
+    </section>
   </main>
-  <footer><div class="container"><p>WebDev Learning Lab • HTML • CSS • JavaScript</p></div></footer>
+  <footer><div class="container"><p>WebDev Learning Lab <span aria-hidden="true">·</span> HTML <span aria-hidden="true">·</span> CSS <span aria-hidden="true">·</span> JavaScript</p></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
